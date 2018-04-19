@@ -7,5 +7,4 @@ Big Goals:
 
 Immediate next step
 - Deal hand to players
-- Command for player to view hand
 - Take from discard pile or draw pile
